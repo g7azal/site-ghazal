@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "admin": "Admin",
+    "adminDash": "Dashboard"
+  },
+  "hero": {
+    "ctaPortfolio": "View Portfolio",
+    "ctaContact": "Get in Touch"
+  },
+  "services": {
+    "heading": "Creative Architectural services",
+    "title": "Our Focus Areas",
+    "starting": "Starting from"
+  },
+  "portfolio": {
+    "title": "Selected Works",
+    "subtitle": "Discover our design commissions",
+    "filterAll": "All",
+    "filterIdentity": "Identity",
+    "filterLogo": "Logo",
+    "filterSocial": "Social Media",
+    "viewProject": "View Project Details",
+    "externalLink": "Visit Brand Website",
+    "viewPdf": "View PDF Presentation",
+    "noItems": "No portfolio items found cataloged."
+  },
+  "about": {
+    "title": "The Designer",
+    "subtitle": "Behind the creative vision",
+    "skills": "Specialized Expertise"
+  },
+  "contact": {
+    "title": "Let's Collaborate",
+    "subtitle": "Formulate your visual identity brief",
+    "name": "Full Name",
+    "email": "Email Address",
+    "message": "Project Details & Message",
+    "submit": "Send Message Request",
+    "submitting": "Transmitting...",
+    "success": "Your inquiry has been successfully sent to Ghazal Works Studio!",
+    "error": "Failed to submit inquiry. Please try again.",
+    "social": "Connect with Mohamed"
+  },
+  "admin": {
+    "login": {
+      "title": "Admin Authentication",
+      "email": "Email Address",
+      "password": "Password",
+      "submit": "Sign In",
+      "error": "Invalid email or credentials"
+    },
+    "dash": {
+      "title": "Studio Control Panel",
+      "logout": "Logout",
+      "sections": "Management Layouts",
+      "siteSettings": "Site Settings",
+      "portfolio": "Portfolio Items",
+      "services": "Design Services",
+      "about": "About Biography",
+      "contactInfo": "Social & Contact Links",
+      "messages": "Client Inquiries Inbox"
+    },
+    "settings": {
+      "title": "Global Site Settings",
+      "taglineEn": "Tagline (EN)",
+      "taglineAr": "Tagline (AR)",
+      "heroTitleEn": "Hero Title (EN)",
+      "heroTitleAr": "Hero Title (AR)",
+      "heroSubEn": "Hero Subtext (EN)",
+      "heroSubAr": "Hero Subtext (AR)",
+      "logo": "Studio Brand Logo",
+      "logoHelp": "Leave empty or upload a custom image",
+      "save": "Save Site Configuration",
+      "success": "Site settings updated successfully!",
+      "logoRemoved": "Logo removed."
+    },
+    "portfolio": {
+      "title": "Portfolio Manager",
+      "addNew": "Create New Project",
+      "titleEn": "Project Title (EN)",
+      "titleAr": "Project Title (AR)",
+      "descEn": "Project Description (EN)",
+      "descAr": "Project Description (AR)",
+      "category": "Discipline Category",
+      "cover": "Project Cover (Thumbnail)",
+      "gallery": "Project Slides (Gallery)",
+      "pdf": "Presentation PDF (Optional)",
+      "external": "External Client Link (Optional)",
+      "save": "Save Project Core",
+      "deleteConfirm": "Are you absolutely sure you want to delete this project?",
+      "delete": "Delete Project",
+      "cancel": "Cancel",
+      "success": "Project saved successfully!",
+      "successDelete": "Project deleted successfully!"
+    },
+    "services": {
+      "title": "Services Manager",
+      "cardTitle": "Service Item",
+      "price": "Price Tag / Starting At",
+      "save": "Save Service Layouts",
+      "success": "Service updated successfully!"
+    },
+    "about": {
+      "title": "About Biography Manager",
+      "photo": "Designer Picture",
+      "bioEn": "Biography text (EN)",
+      "bioAr": "Biography text (AR)",
+      "skillsHelp": "Separate skills with commas (e.g. Logo Crafting, Brand Consultation)",
+      "skills": "Skillsets",
+      "save": "Save Bio Profile",
+      "success": "About biography saved successfully!"
+    },
+    "contact": {
+      "title": "Contact Links Manager",
+      "whatsapp": "WhatsApp URL or wa.me Link",
+      "instagram": "Instagram Account URL",
+      "facebook": "Facebook Page URL",
+      "email": "Primary Studio Email",
+      "save": "Sync Social Directories",
+      "success": "Social directories updated successfully!"
+    },
+    "inbox": {
+      "title": "Messages Inbox",
+      "unread": "New",
+      "read": "Read",
+      "markAsRead": "Mark as Read",
+      "delete": "Delete",
+      "noMessages": "Inbox is currently idle. No messages yet.",
+      "successRead": "Inquiry marked as read.",
+      "successDelete": "Inquiry deleted."
+    }
+  }
+}

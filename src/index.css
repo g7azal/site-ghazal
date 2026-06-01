@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@500;700;800&family=Cairo:wght@400;500;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0066FF;
+  --color-brand-hover: #0044CC;
+  --color-border-glow: rgba(0, 102, 255, 0.15);
+  --color-studio-dark: #0A0A0A;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cabinet Grotesk", "Inter", sans-serif;
+  --font-arabic: "Cairo", "Tajawal", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    @apply transition-colors duration-300;
+  }
+  
+  body {
+    @apply transition-colors duration-300 font-sans antialiased;
+  }
+  
+  html[dir="rtl"] {
+    font-family: var(--font-arabic), "Cairo", sans-serif;
+  }
+  
+  html[dir="ltr"] {
+    font-family: var(--font-sans), sans-serif;
+  }
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 102, 255, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0066FF;
+}
+
+/* Luxury visual accents */
+.blue-glow {
+  text-shadow: 0 0 15px rgba(0, 102, 255, 0.35);
+}
+
+.box-glow {
+  box-shadow: 0 0 20px rgba(0, 102, 255, 0.08);
+}
+
+.box-glow-hover:hover {
+  box-shadow: 0 0 30px rgba(0, 102, 255, 0.18);
+  border-color: rgba(0, 102, 255, 0.4);
+}
+
+/* Layout structural presets for Arabic context */
+html[dir="rtl"] .font-display {
+  font-family: var(--font-arabic), "Cairo", sans-serif;
+  font-weight: 800;
+}
+
+html[dir="ltr"] .font-display {
+  font-family: var(--font-display), "Cabinet Grotesk", sans-serif;
+  font-weight: 700;
+}

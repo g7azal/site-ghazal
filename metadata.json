@@ -1,0 +1,6 @@
+{
+  "name": "Ghazal Works Studio",
+  "description": "Full-stack bilingual (Arabic/English) portfolio & visual identity design studio with admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
